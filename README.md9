@@ -1,0 +1,96 @@
+# MacOS Threat Analysis
+
+**Building enterprise-grade endpoint detection where blind spots don't exist.**
+
+This repository contains the foundational threat analysis for macOS endpoint security, complete with kill chain analysis, detection architecture, and a 13-issue product roadmap.
+
+## 📋 What's Inside
+
+- **Threat Analysis** — 4 detailed attack kill chains with exact APIs and file paths
+- **Blind Spot Analysis** — Why current tools fail on macOS
+- **Detection Requirements** — 5 priorities (P1–P5) grounded in threat reality
+- **GitHub Issues** — 13 actionable tasks ready for your engineering team
+- **Detection Specs** — Technical architecture for each capability
+
+## 🎯 The Problem
+
+- **400% growth** in macOS-targeted attacks since 2024
+- **Current detection rate:** 10% (infostealer threats)
+- **Target detection rate:** 95%+
+
+## 🚀 The Solution
+
+5 detection priorities:
+- **P1:** AppleScript Behavioral Analysis (credential harvesting)
+- **P2:** Cross-Application Link Provenance (non-email phishing)
+- **P3:** C2 Detection (beaconing + TLS fingerprinting)
+- **P4:** Persistence Monitoring (behavioral baselines)
+- **P5:** Gatekeeper Integrity (quarantine protection)
+
+## 📊 Success Metrics
+
+- 95%+ infostealer detection rate
+- <0.1% false positive rate
+- <100ms alert latency
+- <2% CPU overhead
+
+## 📁 Repository Structure
+
+```
+MacOS-Threat-Analysis/
+├── README.md (this file)
+├── docs/
+│   ├── AMOSKYS_Threat_Landscape_Kill_Chain_Analysis.md
+│   └── detection-specs/
+│       └── 01-applescript-behavioral-analysis.md
+├── src/ (detection code - added as we build)
+├── test/ (test malware samples and harness)
+└── issues/ (GitHub issues exported)
+```
+
+## 🔗 Quick Links
+
+- [Complete Threat Analysis](docs/AMOSKYS_Threat_Landscape_Kill_Chain_Analysis.md)
+- [Detection Spec: AppleScript Analysis](docs/detection-specs/01-applescript-behavioral-analysis.md)
+- [GitHub Issues](#) (13 tracked issues)
+- [Project Board](#) (progress tracking)
+
+## 📌 Getting Started
+
+1. Read the [Threat Analysis](docs/AMOSKYS_Threat_Landscape_Kill_Chain_Analysis.md) - understand the attack surface
+2. Check the [GitHub Issues](../../issues) - see what needs to be built
+3. Review the [Detection Spec](docs/detection-specs/01-applescript-behavioral-analysis.md) - understand the technical requirements
+4. Start coding - every issue is ready to implement
+
+## 🎯 Current Status
+
+**Q1 2026:** Design phase
+- [ ] Issue #1: AppleScript design
+- [ ] Issue #4: Link provenance design
+- [ ] Issue #7: C2 detection design
+
+**Q2 2026:** Implementation phase
+- [ ] Issue #2: Unified Log parser
+- [ ] Issue #3: Pattern detection
+- [ ] Issue #5: Event correlation
+
+**Q3 2026:** Testing & validation
+
+## 📊 By The Numbers
+
+- 4 attack kill chains documented
+- 5 architectural blind spots explained
+- 5 detection priorities identified
+- 100+ CVEs referenced
+- 13 actionable GitHub issues
+- 12-16 week implementation roadmap
+
+## 🔐 Security Note
+
+This analysis documents real attack techniques currently exploited in the wild. It is intended for defensive purposes only.
+
+---
+
+**Last Updated:** March 2026  
+**Status:** Active Development  
+**Classification:** Open Source Research
